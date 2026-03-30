@@ -1,0 +1,71 @@
+/* ===== History Page Styles ===== */
+.history-section {
+    padding: 40px;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+}
+
+.history-section h1 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.history-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+}
+
+.history-item:hover {
+    transform: scale(1.02);
+}
+
+.history-item h3 {
+    margin-top: 0;
+    color: #444;
+}
+
+.history-item p {
+    margin: 5px 0;
+    color: #666;
+}
+
+/* ===== Navigation and Footer (Basic Example) ===== */
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 10px 20px;
+    background-color: #333;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #eee;
+    color: #444;
+}
